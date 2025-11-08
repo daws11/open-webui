@@ -1,20 +1,70 @@
-.github
+# Backend files (not needed for frontend build)
+backend/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Git and version control
+.git/
+.gitignore
+
+# Documentation
+*.md
+docs/
+!README.md
+
+# Docker files
+docker-compose*.yml
+docker-compose*.yaml
+Dockerfile*
+docker/
+
+# Build artifacts
+build/
+dist/
+node_modules/
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS files
 .DS_Store
-docs
-kubernetes
-node_modules
-/.svelte-kit
-/package
-.env
-.env.*
-vite.config.js.timestamp-*
-vite.config.ts.timestamp-*
-__pycache__
-.idea
-venv
-_old
-uploads
-.ipynb_checkpoints
-**/*.db
-_test
-backend/data/*
+Thumbs.db
+
+# Test files
+test/
+tests/
+*.test.js
+*.spec.js
+
+# Cache files
+.cache/
+.parcel-cache/
+
+# Temporary files
+*.tmp
+*.temp
+
+# CI/CD
+.github/
+.gitlab-ci.yml
+.travis.yml
+
+# Other unnecessary files
+cypress/
+*.gif
+*.png
+*.jpg
+*.jpeg
+static/
+!static/favicon*
